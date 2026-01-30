@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment of Nutritional Status - HGAL Academy</title>
+    
+    <!-- Google Fonts: Merriweather -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via CDN for single file portability) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Custom Styles for Animation and Scroll */
+        body {
+            font-family: 'Merriweather', serif;
+            background: linear-gradient(180deg, #121212 0%, #1e1e24 100%);
+            color: #e2e8f0; /* High contrast text */
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Hide scrollbar for cleaner look but keep functionality */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #121212; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155; 
+            border-radius: 4px;
+        }
+
+        /* Pop-in Animation Base State */
+        .reveal-text {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Active State for Animation */
+        .reveal-text.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Smooth Scroll Behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Highlight Text Style */
+        .highlight {
+            color: #fcd34d; /* Amber-300 */
+            font-weight: 700;
+        }
+        
+        .term {
+            color: #818cf8; /* Indigo-400 */
+            font-weight: 700;
+        }
+
+        /* Custom Button Animation */
+        @keyframes pulse-custom {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.7); }
+            50% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(139, 92, 246, 0); }
+        }
+
+        .vip-btn {
+            animation: pulse-custom 2s infinite;
+        }
+    </style>
+</head>
+<body class="min-h-screen relative pb-20">
+
+    <!-- Scroll Progress Bar -->
+    <div class="fixed top-0 left-0 h-2 bg-gradient-to-r from-blue-500 to-purple-600 z-50 transition-all duration-100 ease-out" id="progressBar" style="width: 0%"></div>
+
+    <!-- Main Content Container -->
+    <div class="max-w-3xl mx-auto px-6 pt-12 pb-24">
+        
+        <!-- Header / Logo Area -->
+        <div class="flex justify-center mb-16 reveal-text">
+            <div class="relative w-full max-w-md flex justify-center">
+                <img src="https://i.imgur.com/eP0BFrd.png" alt="HGAL Academy Logo" class="w-64 md:w-80 object-contain drop-shadow-2xl">
+            </div>
+        </div>
+
+        <!-- Lecture Content -->
+        <div class="space-y-12 text-[22px] md:text-[26px] leading-relaxed md:leading-[1.8] text-gray-200">
+
+            <div class="reveal-text">
+                <p>Hello, class! 👋 Welcome to today's session.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Today, we are going to dive into a very important topic: <span class="highlight">Assessment of Nutritional Status</span>. </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Now, imagine you are a health detective. 🕵️‍♂️ Your job is to find out if a person’s body is getting exactly the right amount of food and nutrients it needs to grow and stay strong. That is exactly what "Assessing Nutritional Status" means.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Basically, there are <span class="highlight">four main methods</span> we use to do this detective work. 🧐 We call these techniques:</p>
+            </div>
+
+            <div class="reveal-text pl-4 border-l-4 border-blue-500">
+                <p>1️⃣ Anthropometric</p>
+                <p>2️⃣ Biochemical</p>
+                <p>3️⃣ Clinical</p>
+                <p>4️⃣ Dietary Survey techniques</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Don't worry about the big names; we are going to break them down one by one! Let’s start with the first one.</p>
+            </div>
+
+            <!-- ANTHROPOMETRIC -->
+            <div class="reveal-text mt-16">
+                <h2 class="text-3xl font-bold text-blue-400 mb-6">📏 Anthropometric Technique</h2>
+            </div>
+
+            <div class="reveal-text">
+                <p>This method is all about <span class="term">measurements</span>. Just like a tailor measures you for clothes, we measure the body to check for health.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>We look at things like:</p>
+                <ul class="list-disc list-inside mt-4 space-y-2 text-gray-300">
+                    <li>Weight ⚖️</li>
+                    <li>Height 📏</li>
+                    <li>Middle upper arm circumference</li>
+                    <li>Chest circumference</li>
+                    <li>Skin fold thickness (how much fat is under the skin)</li>
+                </ul>
+            </div>
+
+            <div class="reveal-text">
+                <p>To get these measurements, we use special tools. You might have seen some of these before, like <strong>weighing scales</strong> and <strong>meter rules</strong>. But we also use a <strong>calibrated fibre tape</strong> and something fancy called a <strong>Herpenden’s caliper</strong> (which pinches the skin gently to measure fat).</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Now, how we measure you depends on your age! 👶👴</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>For <strong>Adults</strong>, we usually assess them using their height, body weight, skin folds, and waist and hip measurements. </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>For <strong>Children</strong> (especially those under five years old), we look at weight gains, head circumference, chest circumference, and the middle upper arm.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Okay, let's zoom in on the adults for a moment. There are three major "calculations" we use for them:</p>
+            </div>
+
+            <!-- BMI SECTION -->
+            <div class="reveal-text mt-12">
+                <h3 class="text-blue-300 font-bold">1. Body Mass Index (BMI)</h3>
+            </div>
+
+            <div class="reveal-text">
+                <p>You have probably heard of this one! The <span class="term">BMI</span> describes the generalized fatness of the body. It helps us know if someone is too heavy or too light for their height.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Here is how we calculate it: We take your <strong>Weight (in kg)</strong> and divide it by your <strong>Height (in meters) squared</strong>. ➗</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Once we get the number, here is what it means:</p>
+                <div class="bg-gray-800 p-6 rounded-2xl mt-4 border border-gray-700 shadow-lg">
+                    <p class="mb-2">🔹 <strong>Less than 18.5</strong> = Underweight</p>
+                    <p class="mb-2">🔹 <strong>18.5 to 24.9</strong> = <span class="text-green-400 font-bold">Normal</span> ✅</p>
+                    <p class="mb-2">🔹 <strong>25.0 to 29.9</strong> = Overweight ⚠️</p>
+                    <p class="mb-2">🔹 <strong>30.0 to 39.9</strong> = Obese 🚨</p>
+                    <p>🔹 <strong>Greater than 40.0</strong> = Morbid Obesity</p>
+                </div>
+            </div>
+
+            <!-- WHR SECTION -->
+            <div class="reveal-text mt-12">
+                <p>Okay, let’s now move on to the second calculation...</p>
+                <h3 class="text-blue-300 font-bold mt-6">2. Waist-Hip Ratio (WHR)</h3>
+            </div>
+
+            <div class="reveal-text">
+                <p>While BMI looks at the whole body, <span class="term">WHR</span> measures "central" or abdominal obesity. This basically checks if you are carrying too much weight around your tummy. 🤰</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>We calculate this by dividing the <strong>Waist size</strong> by the <strong>Hip measurement</strong>.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Here are the safety zones:</p>
+                <ul class="mt-4 space-y-4">
+                    <li>👩 <strong>For Females:</strong> The ratio should be <span class="highlight">less than 0.81</span>. Anything above 0.81 indicates obesity.</li>
+                    <li>👨 <strong>For Males:</strong> The ratio should be <span class="highlight">less than 1</span>. Anything above this is a sign of abdominal obesity.</li>
+                </ul>
+            </div>
+
+            <div class="reveal-text">
+                <p>There is also the <strong>Waist-Height Ratio</strong>. For both males and females, this should not be greater than <strong>0.50</strong>.</p>
+            </div>
+
+            <!-- BIOCHEMICAL -->
+            <div class="reveal-text mt-20">
+                <p>Now that we understand measurements, let’s talk about the next method. 🧪</p>
+                <h2 class="text-3xl font-bold text-blue-400 mt-6 mb-6">🔬 Biochemical Assessment</h2>
+            </div>
+
+            <div class="reveal-text">
+                <p>This is the "Lab Test" method. It requires taking samples like blood 🩸, urine, stools, finger nails, or even hair!</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Why do we do this? To check the exact levels of protein, fat, or vitamins inside the body. Biochemical assessment is one of the most <span class="highlight">reliable techniques</span>, but—and there is a big but—it requires highly trained experts and expensive tools. 💰</p>
+            </div>
+
+            <!-- CLINICAL -->
+            <div class="reveal-text mt-20">
+                <p>Let’s now dive into the third method...</p>
+                <h2 class="text-3xl font-bold text-blue-400 mt-6 mb-6">🩺 Clinical Assessment</h2>
+            </div>
+
+            <div class="reveal-text">
+                <p>This is carried out by professional health care providers, like doctors or nurses. It involves a thorough physical examination from <strong>head to toe</strong>. 🦶👤</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>They look closely at your body for clues:</p>
+                <ul class="list-disc list-inside mt-4 space-y-3 text-gray-300">
+                    <li><strong>Hair:</strong> Is it fluffy, thick, dark? Or is it reddish/brownish? (Often checked in children).</li>
+                    <li><strong>Skin:</strong> Is it smooth? Or is it flaky, scaly, wrinkled, or flabby?</li>
+                    <li><strong>Face:</strong> They check the tongue and conjunctiva (the eyes) for paleness. 👀</li>
+                </ul>
+            </div>
+
+            <!-- DIETARY SURVEY -->
+            <div class="reveal-text mt-20">
+                <p>Next, we’ll look at the final method...</p>
+                <h2 class="text-3xl font-bold text-blue-400 mt-6 mb-6">📝 Dietary Survey</h2>
+            </div>
+
+            <div class="reveal-text">
+                <p>This one is all about what you EAT. 🍔🥗 We get this information by asking questions or checking records. There are three common ways to do this:</p>
+            </div>
+
+            <div class="reveal-text pl-4 border-l-4 border-yellow-500 space-y-6">
+                <p><strong>1. 24-Hour Recall:</strong> We ask the person to remember and tell us everything they ate or drank in the last 24 hours. 🕒</p>
+                <p><strong>2. Food Intake Record (Food Diary):</strong> Here, the person writes down everything they eat or drink for a set time, usually 2 to 7 days. 📖</p>
+                <p><strong>3. Food Frequency Questionnaire (FFQ):</strong> This is a list of different foods, and you just tick how often (how frequently) you eat them.</p>
+            </div>
+
+            <!-- USEFULNESS -->
+            <div class="reveal-text mt-20">
+                <p>At this point, it’s important to consider... <strong>Why do we do all this?</strong> 🤔</p>
+                <h2 class="text-3xl font-bold text-blue-400 mt-6 mb-6">🌟 The Usefulness of Anthropometric Indices</h2>
+            </div>
+
+            <div class="reveal-text">
+                <p>Out of all the methods we just discussed, the <strong>Anthropometric</strong> (measurement) one is the cheapest and the most frequently used. It is super useful for detecting "Non-Communicable Chronic Diseases" (NCCDs) before they become a big problem. 🛡️</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Here is why it helps us:</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>📌 <span class="term">Using BMI:</span> It warns us about obesity. If an adult's BMI is above 25 but less than 30, we know they are overweight. It also helps us spot boys and girls who might become obese when they grow up.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>It also helps identify young people who are <span class="highlight">underweight</span>. Being underweight is serious—it can lead to poor academic performance in school and low productivity. 📉</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Let's look at the numbers for young people (ages 2 to 20):</p>
+                <ul class="list-none mt-4 space-y-4">
+                    <li class="bg-gray-800 p-4 rounded-lg">👦 <strong>Boys:</strong> BMI less than 14.8 is Underweight.</li>
+                    <li class="bg-gray-800 p-4 rounded-lg">👧 <strong>Girls:</strong> BMI less than 14.4 is Underweight.</li>
+                </ul>
+            </div>
+
+            <div class="reveal-text">
+                <p>On the flip side, a BMI between 18.4 to 19.2 for boys, and 18.0 to 19.0 for girls (ages 2 to 20) is classified as <strong>Overweight</strong>.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Why worry about being overweight? Because it leads to obesity. And obesity is a main cause of serious diseases like hypertension (high blood pressure), stroke, diabetes, and heart disease. 💔</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>📌 <span class="term">Using WHR (Waist-Hip Ratio):</span> This measures abdominal obesity, which is linked to cardiovascular diseases, adult diabetes mellitus, and even certain cancers like colorectal, breast, and prostate cancers. The risk for women increases when WHR is above 0.8, and for men when it is above 1.0.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Finally, just the <span class="highlight">Waist Size</span> alone tells us a lot. If a man's waist is larger than <strong>102cm</strong>, or a woman's is larger than <strong>88cm</strong>, it is classified as obesity.</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>So, you see, simple measurements can save lives! 🙌</p>
+            </div>
+
+            <!-- VIP Section (Continuous Flow) -->
+            <div class="reveal-text mt-16 pt-8 border-t border-gray-800">
+                <p>That brings us to the end of our lesson on nutritional assessment! Before you go, I have something special for you. 🎁</p>
+            </div>
+
+            <div class="reveal-text">
+                <p>Join our VIP if you're yet to, for more study materials and other bonuses (worth #115,000)! 🚀</p>
+            </div>
+
+            <div class="reveal-text text-center mt-8 mb-12">
+                <p class="mb-4">For more details click below 👇</p>
+                
+                <a href="https://tinyurl.com/2dbtvx2b" target="_blank" class="inline-block">
+                    <button class="vip-btn bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold py-4 px-12 rounded-full text-xl shadow-lg transform transition-all duration-300">
+                        Click Here
+                    </button>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Scroll Progress Bar Logic
+        window.addEventListener('scroll', () => {
+            const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (scrollTop / scrollHeight) * 100;
+            document.getElementById('progressBar').style.width = scrolled + "%";
+        });
+
+        // Intersection Observer for Text "Pop-in" Animation
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Optional: Stop observing once visible to save resources
+                    // observer.unobserve(entry.target); 
+                }
+            });
+        }, observerOptions);
+
+        // Select all text blocks to animate
+        const textBlocks = document.querySelectorAll('.reveal-text');
+        textBlocks.forEach(block => {
+            observer.observe(block);
+        });
+    </script>
+</body>
+  </html>
